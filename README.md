@@ -1,4 +1,4 @@
-# Docker image of Alpine with OpenSSH installed
+# Docker image of Alpine with OpenSSH client installed
 
 This is a Docker container image based on [Alpine](https://hub.docker.com/_/alpine), with different versions of the OpenSSH client installed. It was created to perform verification based on OpenSSH version differences.
 
