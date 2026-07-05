@@ -1,6 +1,6 @@
-TAGS="--tag sig9/alpine-openssl:${OPENSSL}"
+TAGS="--tag sig9/alpine-openssh-client:${OPENSSH}"
 if [ -n "${LATEST}" ]; then
-  TAGS="${TAGS} --tag sig9/alpine-openssl:latest"
+  TAGS="${TAGS} --tag sig9/alpine-openssh-client:latest"
 fi
 
 docker buildx build \
