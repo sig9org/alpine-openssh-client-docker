@@ -24,3 +24,4 @@ ALPINE=3.20 REPOSITORY=3.20  OPENSSH=9.7_p1-r5 SSHPASS=1.10-r0 PLATFORM=linux/am
 ALPINE=3.21 REPOSITORY=3.21  OPENSSH=9.9_p2-r0 SSHPASS=1.10-r0 PLATFORM=linux/amd64,linux/arm/v6 /bin/sh -c ./build.sh
 ALPINE=3.22 REPOSITORY=3.22  OPENSSH=10.0_p1-r10 SSHPASS=1.10-r0 PLATFORM=linux/amd64,linux/arm/v6 /bin/sh -c ./build.sh
 ALPINE=3.23 REPOSITORY=3.23  OPENSSH=10.2_p1-r0 SSHPASS=1.10-r0 PLATFORM=linux/amd64,linux/arm/v6 /bin/sh -c ./build.sh
+ALPINE=3.24 REPOSITORY=3.24  OPENSSH=10.3_p1-r0 SSHPASS=1.10-r0 PLATFORM=linux/amd64,linux/arm/v6 LATEST=true /bin/sh -c ./build.sh

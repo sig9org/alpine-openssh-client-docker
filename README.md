@@ -7,6 +7,7 @@ This is a Docker container image based on [Alpine](https://hub.docker.com/_/alpi
 [sig9/alpine-openssh-client](https://hub.docker.com/r/sig9/alpine-openssh-client) supports the following tags:
 
 - [latest](https://hub.docker.com/layers/sig9/alpine-openssh-client/latest)
+- [10.3_p1-r0](https://hub.docker.com/layers/sig9/alpine-openssh-client/10.3_p1-r0)
 - [10.2_p1-r0](https://hub.docker.com/layers/sig9/alpine-openssh-client/10.2_p1-r0)
 - [10.0_p1-r10](https://hub.docker.com/layers/sig9/alpine-openssh-client/10.0_p1-r10)
 - [9.9_p2-r0](https://hub.docker.com/layers/sig9/alpine-openssh-client/9.9_p2-r0)
@@ -60,25 +61,14 @@ OpenSSH_6.6.1p1-hpn14v4, OpenSSL 1.0.1u  22 Sep 2016
 
 ```sh
 docker buildx build \
-  --build-arg ALPINE=3.23 \
-  --build-arg REPOSITORY=3.23 \
-  --build-arg OPENSSH=10.2_p1-r0 \
+  --build-arg ALPINE=3.24 \
+  --build-arg REPOSITORY=3.24 \
+  --build-arg OPENSSH=10.3_p1-r0 \
   --build-arg SSHPASS=1.10-r0 \
   --platform linux/amd64,linux/arm/v6 \
   --output=type=registry \
+  --tag sig9/alpine-openssh-client:10.3_p1-r0 \
   --tag sig9/alpine-openssh-client:latest \
-  .
-```
-
-```sh
-docker buildx build \
-  --build-arg ALPINE=3.23 \
-  --build-arg REPOSITORY=3.23 \
-  --build-arg OPENSSH=10.2_p1-r0 \
-  --build-arg SSHPASS=1.10-r0 \
-  --platform linux/amd64,linux/arm/v6 \
-  --output=type=registry \
-  --tag sig9/alpine-openssh-client:10.2_p1-r0 \
   .
 ```
 
@@ -87,7 +77,7 @@ docker buildx build \
 ### Connect to the container shell
 
 ```sh
-docker run -it -d --name alpine alpine:3.23.3
+docker run -it -d --name alpine alpine:3.24.1
 docker exec -it alpine ash
 ```
 

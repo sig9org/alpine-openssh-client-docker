@@ -1,3 +1,8 @@
+TAGS="--tag sig9/alpine-openssl:${OPENSSL}"
+if [ -n "${LATEST}" ]; then
+  TAGS="${TAGS} --tag sig9/alpine-openssl:latest"
+fi
+
 docker buildx build \
   --build-arg ALPINE=${ALPINE} \
   --build-arg REPOSITORY=${REPOSITORY} \
@@ -5,5 +10,5 @@ docker buildx build \
   --build-arg SSHPASS=${SSHPASS} \
   --platform ${PLATFORM} \
   --output=type=registry \
-  --tag sig9/alpine-openssh-client:${OPENSSH} \
+  $TAGS \
   .
